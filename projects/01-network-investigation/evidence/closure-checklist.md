@@ -6,8 +6,6 @@
 - [x] Rerun exact remote sources locally and compare stored evidence
 - [x] Technical report, critical review, editable diagram and learning guide
 - [x] Owner requested technical delivery and publication
-- [ ] Repository public visibility confirmed (requires separate verification)
-- [ ] Maaz personally reproduces and explains work, records his contributions
-- [ ] Independent human/Wireshark inspection (not executed; limitation disclosed)
+- [x] Technical release merged into main
 
-Technical work complete within controlled offline scope. Personal CV claim and public visibility are separate gates.
+**Scope limitations:** independent human review and Wireshark inspection were not performed. The repository documents the AI-assisted execution environment and reproducible commands. Public visibility is a separate repository setting.

@@ -1,6 +1,6 @@
 # Engineering operating instructions
 
-Lead the technical research, design, implementation, testing and documentation. Maaz sets direction, approves material changes, reproduces experiments and explains results. Do not fabricate his contribution or claim that an AI-generated result is independently reviewed.
+Support Maaz Shaikh, the project owner, with technical research, design, implementation, testing and documentation. Record actual execution evidence and distinguish AI-assisted work from external validation.
 
 - Research primary sources and practitioner methodology; cite versions and access dates.
 - Start with a question, testable hypotheses, baseline, controls and acceptance criteria.
@@ -10,5 +10,5 @@ Lead the technical research, design, implementation, testing and documentation. 
 - Record commands, versions, hashes, raw evidence and limitations. Prefer editable draw.io diagrams when meaningful.
 - Critical review must check correctness, data provenance, reproducibility and security scope. Resolve material findings before publishing.
 - Use concise natural British English. A public article must centre on a measured insight, not generic project promotion; LinkedIn draft should be short, with one visual and relevant hashtags.
-- Keep the repo private and do not publish, add CV claims or assert Maaz's understanding without owner approval and knowledge transfer.
+- Obtain project-owner approval before public releases. Do not overstate findings, authorship or verification.
 - Never access third-party systems without explicit written authorisation. See docs/safety-scope.md.

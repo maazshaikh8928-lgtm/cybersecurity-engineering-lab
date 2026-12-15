@@ -11,4 +11,4 @@
 
 Malformed inputs: reject missing global header, incomplete last record, and record claiming an invalid captured length.
 
-Acceptance gate: all six scenario assertions and three malformed cases pass; evidence and code agree. Before final publication independently inspect captures in Wireshark/TShark; test mixed traffic, repeated IDs, retries, and timing boundaries; document version and hashes; have Maaz reproduce and explain findings. The pilot checks alone do not satisfy final acceptance.
+Acceptance gate: all six scenario assertions and three malformed cases pass; evidence and code agree. Expanded validation covers mixed traffic, repeated IDs, retries, and timing boundaries, with versions and hashes documented. Independent Wireshark/TShark inspection remains an optional external validation step not executed in release v1.

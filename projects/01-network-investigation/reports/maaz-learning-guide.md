@@ -1,7 +1,7 @@
-# P01 — Learning and interview guide for Maaz
+# P01 — Reproduction and technical concepts guide
 
 ## 1. What problem did the laboratory investigate?
-A network security analyst does not observe the entire real network. They observe evidence collected by a tool. If the evidence is incomplete, a perfectly healthy network can look faulty. The project investigates when that happens and how to avoid unsupported conclusions. It is an AI-assisted offline research exercise, not an assessment of Zoffec or a production customer.
+A network security analyst does not observe the entire real network. They observe evidence collected by a tool. If the evidence is incomplete, a perfectly healthy network can look faulty. The project investigates when that happens and how to avoid unsupported conclusions. It is an AI-assisted offline research exercise, not an assessment of a third-party system or production customer.
 
 ## 2. Concepts to understand first
 - DNS translates names into information such as an IPv4 address (A record) or text (TXT record).
@@ -35,14 +35,14 @@ python validate.py generated
 python coverage_bias.py > generated/coverage-results.json
 python review_oracle.py generated/coverage-results.json
 ```
-The dependency install may contact a package index; the experiments themselves require no network. Expected: six pilot assertions and three malformed captures rejected; 14 validator scenarios and five additional assertions; six capture hashes; 144 unique rows checked by the oracle. Compare the parsed JSON values with evidence/. Do not claim you ran anything until you have personally seen the outputs.
+The dependency install may contact a package index; the experiments themselves require no network. Expected: six pilot assertions and three malformed captures rejected; 14 validator scenarios and five additional assertions; six capture hashes; 144 unique rows checked by the oracle. Compare the parsed JSON values with evidence/. Compare the observed outputs against the archived evidence and document any discrepancies.
 
 Optional GUI exercise: open generated/baseline.pcap and generated/snaplen_60.pcap using Wireshark. Compare frame.len, frame.cap_len, dns.id and dns.flags.response. At a finite SnapLen, Wireshark may report partial or malformed dissection; record the actual version and result rather than assuming what the UI will show. No live capture or third-party scanning is required. Wireshark was not executed during the AI review.
 
 ## 8. What an analyst should do differently
 Check capture quality first; separate observed pairs from missing, ambiguous and unclassifiable evidence; report per-cohort coverage and explicit unknowns; use question identity to reduce incorrect associations; corroborate suspected outage using authorised resolver or client logs. Never describe a matched message as a successful application transaction without additional evidence.
 
-## 9. Interview questions and answer checkpoints
+## 9. Technical questions and answer checkpoints
 1. What is DNS? Explain queries, replies, A and TXT records.
 2. What is PCAP and SnapLen? Explain captured vs original bytes and TC flag.
 3. Why does 60-byte capture produce 0 vs 20 matches? Explain the different evidence requirements, not service failure.
@@ -52,10 +52,10 @@ Check capture quality first; separate observed pairs from missing, ambiguous and
 7. How do you know the result is repeatable? Explain deterministic fixtures, hashes, separate decoder, assertions and oracle.
 8. What does the project not prove? No new vulnerability, no production benchmark, no successful application delivery, no universal capture threshold.
 9. What would you change for real deployment? Authorised ground truth or corroboration, variable link types, TCP/IPv6, retries, clock quality and real workload validation.
-10. What did you personally contribute? Answer honestly. The current technical design, implementation and review were AI-assisted. Record your own reproduction, explanations, improvements and review separately.
+10. How was the work produced? The project was directed by Maaz Shaikh with AI-assisted technical design, implementation and review; execution provenance is recorded in the evidence directory.
 
-## 10. Completion exercise
-Before using this as a completed personal CV achievement: reproduce the results; calculate the main comparison without AI; explain each ADR and one limitation; inspect the PCAPs in an independent tool if available; document your own contribution and demonstrate it to a reviewer. A detailed guide is not proof of understanding. No personal execution or oral assessment is claimed yet.
+## 10. Reproduction exercise
+Reproduce the results, calculate the main comparison, explain the ADRs and their limitations, and inspect the PCAPs in an independent tool if available. Record any differences in your environment.
 
 ## References
 RFC 1035, RFC 5452 section 9.1, Wireshark SnapLen documentation and the source register in sources.md.

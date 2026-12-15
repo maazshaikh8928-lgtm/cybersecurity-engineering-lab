@@ -5,6 +5,6 @@
 - Medium: fixed timing threshold, packet shape and exact duplicates — explicit fixture constraints, not production.
 - Medium: coverage model has prior pair identity; cannot benchmark arbitrary correlation; keep distinct from PCAP experiment.
 - Medium: source provenance and dependency pinning recorded; no third-party capture redistribution.
-- Open: independent Wireshark/manual analysis, candidate local reproduction and oral explanation, external review and owner release approval. Do not label this production-ready or a new CVE.
+- Scope limitations: independent Wireshark/manual analysis and external peer review were not performed. Do not label this production-ready or a new CVE.
 
-All measured technical claims in the report are bounded by executed fixtures. No publication or CV approval.
+All measured technical claims in the report are bounded by executed fixtures.
