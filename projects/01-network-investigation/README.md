@@ -1,14 +1,18 @@
 # P01 — When network evidence changes the story
 
-Read [design](design.md), [technical report](reports/final-investigation.md), [critical review](reports/technical-review.md), [ADRs](adrs/) and [evidence](evidence/).
+**Technical release v1:** completed controlled offline experiments; candidate reproduction and external review remain open.
 
-Reproduce from this directory with Node and Python, using a virtual environment and the pinned dependency:
+Read the [technical report](reports/final-investigation.md), [release review](reports/release-review.md), [learning and interview guide](reports/maaz-learning-guide.md), [design](design.md), [ADRs](adrs/) and [evidence](evidence/). Editable [architecture diagram](diagrams/evidence-flow.drawio).
+
+## Reproduce
+Use Node.js and Python with the pinned dependency:
 ```sh
-node experiment.cjs generated
+python -m venv .venv
+# Activate the environment for your operating system.
 python -m pip install -r requirements.txt
+node experiment.cjs generated
 python validate.py generated
-python coverage_bias.py
+python coverage_bias.py > generated/coverage-results.json
+python review_oracle.py generated/coverage-results.json
 ```
-The experiments perform no network activity; dependency installation may need access to a package index or an offline wheel. Generated captures are ignored, reproducible from source. Compare parsed evidence values and SHA-256 hashes.
-
-Status: bounded technical experiments executed; candidate/human review and release gates pending. Wireshark not executed. No claim of novel vulnerability or commercial experience.
+Compare the parsed evidence and capture hashes. No experiment network I/O; dependency installation may use a package index. No real-world vulnerability, operational accuracy or candidate proficiency claim.
