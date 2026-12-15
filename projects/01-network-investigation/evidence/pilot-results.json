@@ -1,0 +1,122 @@
+{
+  "results": {
+    "baseline": {
+      "snaplen": 65535,
+      "groundTruthTransactions": 20,
+      "rows": 40,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 20,
+        "queryOnly": 0,
+        "responseOnly": 0
+      },
+      "full": {
+        "matched": 20,
+        "queryOnly": 0,
+        "responseOnly": 0
+      }
+    },
+    "four_missing_responses": {
+      "snaplen": 65535,
+      "groundTruthTransactions": 20,
+      "rows": 36,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 16,
+        "queryOnly": 4,
+        "responseOnly": 0
+      },
+      "full": {
+        "matched": 16,
+        "queryOnly": 4,
+        "responseOnly": 0
+      }
+    },
+    "four_duplicate_responses": {
+      "snaplen": 65535,
+      "groundTruthTransactions": 20,
+      "rows": 44,
+      "duplicates": 4,
+      "truncated": 0,
+      "unclassified": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 20,
+        "queryOnly": 0,
+        "responseOnly": 0
+      },
+      "full": {
+        "matched": 20,
+        "queryOnly": 0,
+        "responseOnly": 0
+      }
+    },
+    "snaplen_60": {
+      "snaplen": 60,
+      "groundTruthTransactions": 20,
+      "rows": 40,
+      "duplicates": 0,
+      "truncated": 20,
+      "unclassified": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 20,
+        "queryOnly": 0,
+        "responseOnly": 0
+      },
+      "full": {
+        "matched": 0,
+        "queryOnly": 20,
+        "responseOnly": 0
+      }
+    },
+    "snaplen_30": {
+      "snaplen": 30,
+      "groundTruthTransactions": 20,
+      "rows": 40,
+      "duplicates": 0,
+      "truncated": 40,
+      "unclassified": 40,
+      "reversals": 0,
+      "header": {
+        "matched": 0,
+        "queryOnly": 0,
+        "responseOnly": 0
+      },
+      "full": {
+        "matched": 0,
+        "queryOnly": 0,
+        "responseOnly": 0
+      }
+    },
+    "reverse_record_order": {
+      "snaplen": 65535,
+      "groundTruthTransactions": 20,
+      "rows": 40,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "reversals": 39,
+      "header": {
+        "matched": 20,
+        "queryOnly": 0,
+        "responseOnly": 0
+      },
+      "full": {
+        "matched": 20,
+        "queryOnly": 0,
+        "responseOnly": 0
+      }
+    }
+  },
+  "checks": {
+    "scenariosPassed": 6,
+    "malformedFilesRejected": 3
+  }
+}
