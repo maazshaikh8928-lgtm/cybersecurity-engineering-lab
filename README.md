@@ -5,7 +5,7 @@ Reproducible defensive security research and engineering experiments. Personal d
 | Project | Status |
 | --- | --- |
 | [P01 — DNS evidence reliability and measurement bias](projects/01-network-investigation/) | Completed — technical release v1 |
-| P02 — SOC monitoring | Planned |
+| [P02 — SOC monitoring and incident response](projects/02-soc-monitoring/) | In progress — research and design |
 | P03 — authorised application assessment | Planned |
 | P04 — Python security automation | Planned |
 
