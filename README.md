@@ -1,16 +1,11 @@
 # Cybersecurity Engineering Lab
+Reproducible defensive security research and engineering experiments. AI-assisted learning portfolio; contributions and limitations must be disclosed.
 
-Reproducible cybersecurity investigations, security engineering experiments and defensive security research.
+| Project | Status |
+| --- | --- |
+| [P01 — DNS evidence reliability and measurement bias](projects/01-network-investigation/) | Technical report candidate; candidate/release gates open |
+| P02 — SOC monitoring | Planned |
+| P03 — authorised application assessment | Planned |
+| P04 — Python security automation | Planned |
 
-An AI-assisted learning portfolio owned by Maaz Shaikh. Laboratory work is not commercial security experience. Published claims must reflect verified results and Maaz's actual contributions.
-
-| Project | Scope | Status |
-| --- | --- | --- |
-| P01 | [Network capture completeness](projects/01-network-investigation/README.md) | Offline pilot executed; independent tool validation pending |
-| P02 | SOC monitoring and incident response | Planned |
-| P03 | Authorised web application security assessment | Planned |
-| P04 | Python security detection and reporting | Planned |
-
-## Principles
-
-Free tools; synthetic or authorised data; reproducible experiments; explicit limitations; original evidence; critical review; approval before public release. See [AGENTS.md](AGENTS.md) and [scope](docs/safety-scope.md). Original work uses the existing MIT licence; third-party materials retain their respective terms.
+Free resources, original experiments, evidence, ADRs, review, no public release without approval. MIT licence retained. See AGENTS.md and docs/safety-scope.md.

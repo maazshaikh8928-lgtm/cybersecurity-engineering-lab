@@ -1,0 +1,450 @@
+{
+  "python": "3.13.5",
+  "dnspython": "2.8.0",
+  "capture_hashes": {
+    "baseline": "c83af4ff8772c8618629d00fb1bf8120078f6fe92c392db61c1be4cd18415178",
+    "four_missing_responses": "abcac279a3718df6f416f4f6237d3862f83f0ca5bce15a010f1c358e2977b9c6",
+    "four_duplicate_responses": "0f945c24b22f9819b007b267a8af01e4ed128ccad679ad8516c00f51e0555abf",
+    "snaplen_60": "f072ea628c43c95a0bfe9a6422d3c29b7990542924d287d18925be2e5e5088b2",
+    "snaplen_30": "1fbc4ed0a13a1764f8528ff7ef45f7ff53ff44c6f39a574c2f94a12719c8af98",
+    "reverse_record_order": "fa18cda37b56649d726d9498f2f7c3cb4f83d7e21fbb53a9dbf70f9bf203000f"
+  },
+  "scenarios_passed": 14,
+  "additional_assertions_passed": 5,
+  "results": {
+    "baseline": {
+      "records": 40,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 40,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "four_duplicate_responses": {
+      "records": 44,
+      "duplicates": 4,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 40,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "four_missing_responses": {
+      "records": 36,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 36,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 16,
+        "query_only": 4,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 16,
+        "query_only": 4,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 16,
+        "query_only": 4,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "reverse_record_order": {
+      "records": 40,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 40,
+      "protocol_tc": 0,
+      "reversals": 39,
+      "header": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "snaplen_30": {
+      "records": 40,
+      "duplicates": 0,
+      "truncated": 40,
+      "unclassified": 40,
+      "non_dns": 0,
+      "complete_dns": 0,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "snaplen_60": {
+      "records": 40,
+      "duplicates": 0,
+      "truncated": 20,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 20,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 0,
+        "query_only": 20,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "mixed_udp": {
+      "records": 41,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 1,
+      "complete_dns": 40,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 20,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "same_id_different_ports": {
+      "records": 4,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 4,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 2,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 2,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 2,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "same_key_different_question": {
+      "records": 4,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 4,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 1,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 2,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 2,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "retry_same_question": {
+      "records": 3,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 3,
+      "protocol_tc": 0,
+      "reversals": 1,
+      "header": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 1,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 1,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 1,
+        "outside_window": 0
+      }
+    },
+    "late_response": {
+      "records": 2,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 2,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 1
+      },
+      "question": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 1
+      },
+      "full": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 1
+      }
+    },
+    "response_before_query": {
+      "records": 2,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 2,
+      "protocol_tc": 0,
+      "reversals": 1,
+      "header": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 1
+      },
+      "question": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 1
+      },
+      "full": {
+        "matched": 0,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 1
+      }
+    },
+    "dns_tc_not_capture_truncation": {
+      "records": 2,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 2,
+      "protocol_tc": 1,
+      "reversals": 0,
+      "header": {
+        "matched": 1,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 1,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 1,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    },
+    "mismatched_question": {
+      "records": 2,
+      "duplicates": 0,
+      "truncated": 0,
+      "unclassified": 0,
+      "non_dns": 0,
+      "complete_dns": 2,
+      "protocol_tc": 0,
+      "reversals": 0,
+      "header": {
+        "matched": 1,
+        "query_only": 0,
+        "response_only": 0,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "question": {
+        "matched": 0,
+        "query_only": 1,
+        "response_only": 1,
+        "ambiguous": 0,
+        "outside_window": 0
+      },
+      "full": {
+        "matched": 0,
+        "query_only": 1,
+        "response_only": 1,
+        "ambiguous": 0,
+        "outside_window": 0
+      }
+    }
+  }
+}
