@@ -1,0 +1,9 @@
+generated/
+node_modules/
+.env
+.env.*
+*.pcap
+*.pcapng
+__pycache__/
+.venv/
+.DS_Store
